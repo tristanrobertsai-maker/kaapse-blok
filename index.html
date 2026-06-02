@@ -25,6 +25,7 @@
       font-family: 'Source Sans 3', sans-serif;
       font-weight: 300;
       overflow-x: hidden;
+      font-size: 18px;
     }
 
     /* ===== CUSTOM SCROLLBAR ===== */
@@ -64,10 +65,10 @@
       box-shadow: 0 0 20px rgba(232,67,10,0.4);
     }
     .nav-logo em { color: var(--fire); font-style: normal; }
-    .nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
+    .nav-links { display: flex; gap: 2.2rem; list-style: none; align-items: center; }
     .nav-links a {
-      font-weight: 600; font-size: 0.75rem;
-      letter-spacing: 0.18em; text-transform: uppercase;
+      font-weight: 600; font-size: 0.95rem;
+      letter-spacing: 0.12em; text-transform: uppercase;
       text-decoration: none; color: rgba(242,232,213,0.6);
       transition: color 0.2s; position: relative;
     }
@@ -80,9 +81,9 @@
     .nav-links a:hover::after { width: 100%; }
     .nav-cta {
       background: var(--fire); color: #fff !important;
-      padding: 0.55rem 1.4rem; border-radius: 4px;
-      font-weight: 600; font-size: 0.72rem;
-      letter-spacing: 0.14em; text-transform: uppercase;
+      padding: 0.6rem 1.6rem; border-radius: 4px;
+      font-weight: 600; font-size: 0.95rem;
+      letter-spacing: 0.12em; text-transform: uppercase;
       text-decoration: none; transition: all 0.25s;
       box-shadow: 0 2px 12px rgba(232,67,10,0.3);
     }
@@ -106,8 +107,8 @@
     }
     .hero-bg {
       position: absolute; inset: 0;
-      background-image: url('https://images.unsplash.com/photo-1544027993-37dbfe43562a?w=1800&q=85');
-      background-size: cover; background-position: center 40%;
+      background-image: url('https://images.pexels.com/photos/1368382/pexels-photo-1368382.jpeg?auto=compress&cs=tinysrgb&w=1800');
+      background-size: cover; background-position: center 35%;
       animation: slowzoom 22s ease-in-out infinite alternate;
     }
     @keyframes slowzoom { from { transform: scale(1); } to { transform: scale(1.08); } }
@@ -126,17 +127,17 @@
     .hero-content { position: relative; z-index: 2; max-width: 860px; }
     .hero-eyebrow {
       display: inline-flex; align-items: center; gap: 0.7rem;
-      font-size: 0.72rem; letter-spacing: 0.24em;
+      font-size: 1rem; letter-spacing: 0.16em;
       text-transform: uppercase; color: var(--gold);
       margin-bottom: 1.6rem; font-weight: 600;
       background: rgba(232,67,10,0.12);
-      padding: 0.5rem 1.2rem;
+      padding: 0.6rem 1.4rem;
       border: 1px solid rgba(232,67,10,0.25);
       border-radius: 2px;
     }
     .hero-eyebrow::before {
       content: ''; display: block;
-      width: 8px; height: 8px;
+      width: 10px; height: 10px;
       background: var(--fire);
       border-radius: 50%;
       animation: pulse-dot 2s ease-in-out infinite;
@@ -158,9 +159,9 @@
     .hero-sub {
       font-family: 'Libre Baskerville', serif;
       font-style: italic;
-      font-size: clamp(1rem, 1.8vw, 1.18rem);
-      color: rgba(242,232,213,0.72);
-      max-width: 500px; margin-bottom: 2.8rem;
+      font-size: clamp(1.15rem, 2vw, 1.35rem);
+      color: rgba(242,232,213,0.78);
+      max-width: 540px; margin-bottom: 2.8rem;
       line-height: 1.8;
     }
     .hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
@@ -172,21 +173,21 @@
     .hero-stat strong {
       display: block;
       font-family: 'Bebas Neue', sans-serif;
-      font-size: 2.2rem; color: var(--fire);
+      font-size: 2.4rem; color: var(--fire);
       letter-spacing: 0.04em;
     }
     .hero-stat span {
-      font-size: 0.78rem; color: var(--smoke);
+      font-size: 1rem; color: var(--smoke);
       text-transform: uppercase; letter-spacing: 0.1em;
     }
 
     /* ===== BUTTONS ===== */
     .btn {
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      padding: 1rem 2.4rem;
+      display: inline-flex; align-items: center; gap: 0.6rem;
+      padding: 1.1rem 2.4rem;
       font-family: 'Source Sans 3', sans-serif;
-      font-weight: 600; font-size: 0.8rem;
-      letter-spacing: 0.13em; text-transform: uppercase;
+      font-weight: 600; font-size: 1.05rem;
+      letter-spacing: 0.1em; text-transform: uppercase;
       text-decoration: none; border: none; cursor: pointer;
       transition: all 0.25s ease; border-radius: 3px;
       position: relative; overflow: hidden;
@@ -212,14 +213,14 @@
     .btn-wa:hover { box-shadow: 0 8px 35px rgba(37,211,102,0.45); }
     .btn-outline {
       background: transparent; color: var(--cream);
-      border: 1.5px solid rgba(242,232,213,0.25);
+      border: 2px solid rgba(242,232,213,0.3);
     }
     .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
 
     /* ===== TICKER ===== */
     .ticker {
       background: linear-gradient(90deg, var(--fire) 0%, #c73a08 100%);
-      padding: 0.85rem 0; overflow: hidden; white-space: nowrap;
+      padding: 0.9rem 0; overflow: hidden; white-space: nowrap;
       position: relative;
     }
     .ticker::before, .ticker::after {
@@ -231,7 +232,7 @@
       display: inline-block;
       animation: ticker 32s linear infinite;
       font-family: 'Bebas Neue', sans-serif;
-      font-size: 1rem; letter-spacing: 0.14em; color: #fff;
+      font-size: 1.2rem; letter-spacing: 0.12em; color: #fff;
     }
     @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
     .tsep { color: rgba(255,255,255,0.35); margin: 0 1.5rem; }
@@ -248,7 +249,7 @@
     }
     .trust-item {
       display: flex; align-items: center; gap: 1.2rem;
-      padding: 2rem 2.2rem;
+      padding: 2rem 2rem;
       border-right: 1px solid rgba(196,168,130,0.08);
       transition: background 0.3s;
     }
@@ -256,7 +257,7 @@
     .trust-item:last-child { border-right: none; }
     .trust-icon {
       font-size: 2.4rem; flex-shrink: 0;
-      width: 52px; height: 52px;
+      width: 56px; height: 56px;
       display: flex; align-items: center; justify-content: center;
       background: rgba(232,67,10,0.08);
       border-radius: 8px;
@@ -265,17 +266,17 @@
     .trust-item strong {
       display: block;
       font-family: 'Bebas Neue', sans-serif;
-      font-size: 1.05rem; letter-spacing: 0.06em;
-      color: var(--cream);
+      font-size: 1.3rem; letter-spacing: 0.04em;
+      color: var(--cream); margin-bottom: 0.2rem;
     }
-    .trust-item span { font-size: 0.78rem; color: var(--smoke); line-height: 1.45; }
+    .trust-item span { font-size: 1rem; color: var(--smoke); line-height: 1.5; }
 
     /* ===== SECTIONS ===== */
     section { padding: 7rem 4rem; }
     .container { max-width: 1200px; margin: 0 auto; }
     .label {
       display: inline-flex; align-items: center; gap: 0.7rem;
-      font-size: 0.7rem; letter-spacing: 0.24em;
+      font-size: 0.95rem; letter-spacing: 0.18em;
       text-transform: uppercase; color: var(--fire);
       font-weight: 600; margin-bottom: 1rem;
     }
@@ -286,7 +287,7 @@
       display: block;
     }
     .label::after {
-      content: ''; height: 1.5px; width: 32px;
+      content: ''; height: 2px; width: 36px;
       background: linear-gradient(to right, var(--fire), transparent);
       display: block;
     }
@@ -294,13 +295,13 @@
       font-family: 'Bebas Neue', sans-serif;
       font-size: clamp(3rem, 5.5vw, 4.5rem);
       letter-spacing: 0.03em; line-height: 1;
-      margin-bottom: 1.2rem; color: var(--cream);
+      margin-bottom: 1.4rem; color: var(--cream);
     }
     h2 .accent { color: var(--fire); }
     .body-text {
       font-family: 'Libre Baskerville', serif;
-      font-size: 1rem; line-height: 1.85;
-      color: var(--smoke); max-width: 560px;
+      font-size: 1.15rem; line-height: 1.85;
+      color: var(--smoke); max-width: 580px;
     }
 
     /* ===== SPLIT ABOUT ===== */
@@ -341,9 +342,8 @@
       gap: 4px; margin-top: 4rem;
     }
     .wood-card {
-      position: relative; height: 480px;
+      position: relative; height: 500px;
       overflow: hidden; cursor: pointer;
-      transition: flex-grow 0.5s ease;
     }
     .wood-card img {
       width: 100%; height: 100%;
@@ -365,11 +365,11 @@
     .wood-card:hover .wood-overlay {
       background: linear-gradient(to top, rgba(8,6,3,1) 0%, rgba(8,6,3,0.7) 60%, rgba(8,6,3,0.3) 100%);
     }
-    .wood-tags { display: flex; gap: 0.35rem; flex-wrap: wrap; margin-bottom: 0.8rem; }
+    .wood-tags { display: flex; gap: 0.4rem; flex-wrap: wrap; margin-bottom: 0.8rem; }
     .tag {
-      font-size: 0.6rem; letter-spacing: 0.12em;
+      font-size: 0.82rem; letter-spacing: 0.1em;
       text-transform: uppercase;
-      padding: 0.22rem 0.65rem;
+      padding: 0.3rem 0.75rem;
       background: rgba(232,67,10,0.2);
       border: 1px solid rgba(232,67,10,0.4);
       color: #ffaa77;
@@ -382,45 +382,45 @@
     }
     .wood-name {
       font-family: 'Bebas Neue', sans-serif;
-      font-size: 2.5rem; letter-spacing: 0.04em;
+      font-size: 2.6rem; letter-spacing: 0.04em;
       color: var(--cream); line-height: 1;
-      margin-bottom: 0.3rem;
+      margin-bottom: 0.4rem;
     }
     .wood-latin {
-      font-size: 0.8rem; font-style: italic;
-      color: var(--smoke); margin-bottom: 0.7rem;
+      font-size: 1rem; font-style: italic;
+      color: var(--smoke); margin-bottom: 0.8rem;
       opacity: 0.7;
     }
     .wood-desc {
-      font-size: 0.88rem;
-      color: rgba(242,232,213,0.72);
+      font-size: 1.05rem;
+      color: rgba(242,232,213,0.75);
       line-height: 1.65;
       max-height: 0; overflow: hidden;
       transition: max-height 0.6s ease, opacity 0.4s ease;
       opacity: 0;
     }
     .wood-card:hover .wood-desc {
-      max-height: 130px;
+      max-height: 150px;
       opacity: 1;
     }
     .wood-burn-bar {
-      margin-top: 0.8rem; opacity: 0;
+      margin-top: 1rem; opacity: 0;
       transition: opacity 0.5s ease 0.15s;
     }
     .wood-card:hover .wood-burn-bar { opacity: 1; }
     .burn-label {
-      font-size: 0.6rem; letter-spacing: 0.14em;
+      font-size: 0.88rem; letter-spacing: 0.1em;
       text-transform: uppercase; color: var(--smoke);
       display: flex; justify-content: space-between;
-      margin-bottom: 0.3rem;
+      margin-bottom: 0.4rem;
     }
     .burn-track {
-      width: 100%; height: 4px;
+      width: 100%; height: 5px;
       background: rgba(196,168,130,0.15);
-      border-radius: 2px; overflow: hidden;
+      border-radius: 3px; overflow: hidden;
     }
     .burn-fill {
-      height: 100%; border-radius: 2px;
+      height: 100%; border-radius: 3px;
       background: linear-gradient(90deg, var(--gold), var(--fire));
       transition: width 0.8s ease 0.3s;
       width: 0;
@@ -431,7 +431,7 @@
     .extras-section { background: #0A0805; }
     .extras-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
       gap: 1.5rem; margin-top: 3rem;
     }
     .extra-card {
@@ -449,7 +449,7 @@
     }
     .extra-icon {
       font-size: 2.5rem; flex-shrink: 0; line-height: 1;
-      width: 56px; height: 56px;
+      width: 60px; height: 60px;
       display: flex; align-items: center; justify-content: center;
       background: rgba(232,67,10,0.08);
       border-radius: 10px;
@@ -457,16 +457,16 @@
     }
     .extra-card h3 {
       font-family: 'Bebas Neue', sans-serif;
-      font-size: 1.5rem; letter-spacing: 0.04em;
-      color: var(--cream); margin-bottom: 0.4rem;
+      font-size: 1.7rem; letter-spacing: 0.04em;
+      color: var(--cream); margin-bottom: 0.5rem;
     }
     .extra-card p {
-      font-size: 0.88rem; color: var(--smoke);
+      font-size: 1.05rem; color: var(--smoke);
       line-height: 1.65; margin-bottom: 1rem;
     }
     .extra-price {
       font-family: 'Bebas Neue', sans-serif;
-      font-size: 1.15rem; color: var(--gold);
+      font-size: 1.3rem; color: var(--gold);
       letter-spacing: 0.05em;
     }
 
@@ -486,17 +486,17 @@
     .g-card:hover { background: rgba(232,67,10,0.03); }
     .g-icon {
       font-size: 2.2rem; margin-bottom: 1rem; display: block;
-      width: 48px; height: 48px;
+      width: 52px; height: 52px;
       display: flex; align-items: center; justify-content: center;
       background: rgba(232,67,10,0.08);
       border-radius: 8px;
     }
     .g-card h3 {
       font-family: 'Bebas Neue', sans-serif;
-      font-size: 1.3rem; letter-spacing: 0.05em;
-      color: var(--cream); margin-bottom: 0.5rem;
+      font-size: 1.5rem; letter-spacing: 0.04em;
+      color: var(--cream); margin-bottom: 0.6rem;
     }
-    .g-card p { font-size: 0.86rem; color: var(--smoke); line-height: 1.7; }
+    .g-card p { font-size: 1.05rem; color: var(--smoke); line-height: 1.7; }
 
     /* ===== PHOTO BREAK ===== */
     .photo-break { position: relative; height: 520px; overflow: hidden; }
@@ -512,13 +512,13 @@
     .big-quote {
       font-family: 'Libre Baskerville', serif;
       font-style: italic;
-      font-size: clamp(1.5rem, 3.5vw, 2.6rem);
+      font-size: clamp(1.6rem, 3.5vw, 2.8rem);
       color: var(--cream); max-width: 800px;
       padding: 0 2rem; line-height: 1.6;
     }
     .big-quote span { color: var(--gold); }
     .big-quote::before {
-      content: '"'; display: block;
+      content: '\201C'; display: block;
       font-family: 'Bebas Neue', sans-serif;
       font-size: 6rem; color: var(--fire);
       line-height: 1; margin-bottom: -1rem;
@@ -547,18 +547,18 @@
     }
     .price-big {
       font-family: 'Bebas Neue', sans-serif;
-      font-size: 6.5rem; line-height: 1;
+      font-size: 7rem; line-height: 1;
       color: var(--fire);
       text-shadow: 0 0 40px rgba(232,67,10,0.25);
     }
     .price-big sup {
-      font-size: 2.8rem;
+      font-size: 3rem;
       vertical-align: top;
       margin-top: 0.8rem; display: inline-block;
     }
     .price-note {
       font-style: italic; color: var(--smoke);
-      margin-bottom: 2rem; font-size: 1rem;
+      margin-bottom: 2rem; font-size: 1.2rem;
       font-family: 'Libre Baskerville', serif;
     }
 
@@ -572,40 +572,40 @@
     .price-table thead tr { border-bottom: 2px solid var(--fire); background: rgba(232,67,10,0.04); }
     .price-table th {
       font-family: 'Bebas Neue', sans-serif;
-      font-size: 0.88rem; letter-spacing: 0.12em;
+      font-size: 1.1rem; letter-spacing: 0.1em;
       color: var(--smoke); text-transform: uppercase;
-      padding: 1.1rem 1.4rem; text-align: left; font-weight: 400;
+      padding: 1.2rem 1.4rem; text-align: left; font-weight: 400;
     }
     .price-table th:last-child { text-align: right; }
     .price-table td {
-      padding: 1.1rem 1.4rem;
+      padding: 1.2rem 1.4rem;
       border-bottom: 1px solid rgba(196,168,130,0.06);
-      font-size: 0.92rem; color: var(--smoke); vertical-align: middle;
+      font-size: 1.1rem; color: var(--smoke); vertical-align: middle;
     }
     .price-table td:last-child { text-align: right; }
     .price-table tr { transition: background 0.2s; }
     .price-table tbody tr:hover td { background: rgba(232,67,10,0.04); }
     .wood-dot {
-      display: inline-block; width: 10px; height: 10px;
+      display: inline-block; width: 12px; height: 12px;
       border-radius: 50%; margin-right: 0.7rem;
       vertical-align: middle;
       box-shadow: 0 0 8px currentColor;
     }
-    .td-name { color: var(--cream); font-weight: 600; }
+    .td-name { color: var(--cream); font-weight: 600; font-size: 1.15rem; }
     .td-price {
       font-family: 'Bebas Neue', sans-serif;
-      font-size: 1.2rem; letter-spacing: 0.05em; color: var(--gold);
+      font-size: 1.4rem; letter-spacing: 0.05em; color: var(--gold);
     }
     .td-bulk {
       font-family: 'Bebas Neue', sans-serif;
-      font-size: 1.1rem; color: var(--fire);
+      font-size: 1.3rem; color: var(--fire);
     }
     .best-value { background: rgba(232,67,10,0.06) !important; }
     .badge-best {
-      font-size: 0.58rem; letter-spacing: 0.12em;
+      font-size: 0.75rem; letter-spacing: 0.1em;
       text-transform: uppercase;
       background: var(--fire); color: #fff;
-      padding: 0.18rem 0.55rem;
+      padding: 0.2rem 0.6rem;
       margin-left: 0.6rem;
       vertical-align: middle;
       border-radius: 2px;
@@ -615,7 +615,7 @@
     .bulk-section { position: relative; overflow: hidden; }
     .bulk-bg {
       position: absolute; inset: 0;
-      background-image: url('https://images.unsplash.com/photo-1562073085-856cc0a1a4a9?w=1800&q=80');
+      background-image: url('https://images.pexels.com/photos/6270597/pexels-photo-6270597.jpeg?auto=compress&cs=tinysrgb&w=1800');
       background-size: cover; background-position: center;
       filter: brightness(0.12) saturate(0.3);
     }
@@ -640,31 +640,30 @@
     }
     .bulk-card h3 {
       font-family: 'Bebas Neue', sans-serif;
-      font-size: 1.8rem; letter-spacing: 0.04em;
-      color: var(--cream); margin-bottom: 0.3rem;
+      font-size: 2rem; letter-spacing: 0.04em;
+      color: var(--cream); margin-bottom: 0.4rem;
     }
     .bulk-card .bulk-size {
-      font-size: 0.75rem; letter-spacing: 0.12em;
+      font-size: 1rem; letter-spacing: 0.1em;
       text-transform: uppercase; color: var(--smoke);
       margin-bottom: 1.2rem;
     }
     .bulk-card .bulk-price {
       font-family: 'Bebas Neue', sans-serif;
-      font-size: 2.8rem; color: var(--fire);
-      line-height: 1; margin-bottom: 0.3rem;
+      font-size: 3rem; color: var(--fire);
+      line-height: 1; margin-bottom: 0.4rem;
     }
-    .bulk-card .bulk-price sup { font-size: 1.3rem; }
+    .bulk-card .bulk-price sup { font-size: 1.5rem; }
     .bulk-card .bulk-desc {
-      font-size: 0.88rem; color: var(--smoke);
-      line-height: 1.6; margin-bottom: 1.5rem;
+      font-size: 1.05rem; color: var(--smoke);
+      line-height: 1.65; margin-bottom: 1.5rem;
     }
-    .bulk-note { font-size: 0.75rem; color: rgba(196,168,130,0.4); font-style: italic; }
 
     /* ===== ORDER ===== */
     .order-section { position: relative; overflow: hidden; }
     .order-bg {
       position: absolute; inset: 0;
-      background-image: url('https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=1800&q=80');
+      background-image: url('https://images.pexels.com/photos/266539/pexels-photo-266539.jpeg?auto=compress&cs=tinysrgb&w=1800');
       background-size: cover; background-position: center;
       filter: brightness(0.14) saturate(0.4);
     }
@@ -676,24 +675,24 @@
     .steps { list-style: none; margin-top: 2.5rem; }
     .steps li {
       display: flex; gap: 1.8rem; align-items: flex-start;
-      padding: 1.6rem 0;
+      padding: 1.8rem 0;
       border-bottom: 1px solid rgba(196,168,130,0.08);
       transition: padding-left 0.3s;
     }
     .steps li:hover { padding-left: 0.5rem; }
     .step-n {
       font-family: 'Bebas Neue', sans-serif;
-      font-size: 3.5rem; line-height: 1;
+      font-size: 3.8rem; line-height: 1;
       color: var(--fire); opacity: 0.5;
-      flex-shrink: 0; width: 2.5rem;
+      flex-shrink: 0; width: 2.8rem;
     }
     .step-body strong {
       display: block; font-weight: 600;
-      font-size: 0.88rem; letter-spacing: 0.08em;
+      font-size: 1.15rem; letter-spacing: 0.06em;
       text-transform: uppercase; color: var(--cream);
-      margin-bottom: 0.4rem;
+      margin-bottom: 0.5rem;
     }
-    .step-body span { font-size: 0.92rem; color: var(--smoke); line-height: 1.65; }
+    .step-body span { font-size: 1.08rem; color: var(--smoke); line-height: 1.65; }
     .wa-card {
       background: rgba(10,8,5,0.92);
       border: 1px solid rgba(37,211,102,0.15);
@@ -711,22 +710,22 @@
     .wa-icon { font-size: 3.5rem; display: block; margin-bottom: 1.2rem; line-height: 1; }
     .wa-card h3 {
       font-family: 'Bebas Neue', sans-serif;
-      font-size: 2.2rem; color: var(--cream);
-      margin-bottom: 0.5rem; letter-spacing: 0.05em;
+      font-size: 2.4rem; color: var(--cream);
+      margin-bottom: 0.6rem; letter-spacing: 0.05em;
     }
-    .wa-card p { font-size: 0.92rem; color: var(--smoke); margin-bottom: 1.5rem; }
+    .wa-card p { font-size: 1.1rem; color: var(--smoke); margin-bottom: 1.5rem; }
     .wa-phone {
       font-family: 'Bebas Neue', sans-serif;
-      font-size: 2.6rem; color: #4ade80;
+      font-size: 2.8rem; color: #4ade80;
       letter-spacing: 0.06em; display: block;
       margin-bottom: 1.5rem;
     }
     .location-tag {
-      display: inline-flex; align-items: center; gap: 0.4rem;
-      font-size: 0.75rem; letter-spacing: 0.12em;
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      font-size: 1rem; letter-spacing: 0.1em;
       text-transform: uppercase; color: var(--smoke);
       border: 1px solid rgba(196,168,130,0.15);
-      padding: 0.4rem 1rem; margin-bottom: 2rem;
+      padding: 0.5rem 1.2rem; margin-bottom: 2rem;
       border-radius: 2px;
     }
 
@@ -753,7 +752,7 @@
     .footer-logo em { color: var(--fire); font-style: normal; }
     .footer-nav { display: flex; gap: 2rem; }
     .footer-nav a {
-      font-size: 0.78rem; letter-spacing: 0.1em;
+      font-size: 1rem; letter-spacing: 0.1em;
       text-transform: uppercase; color: var(--smoke);
       text-decoration: none; transition: color 0.2s;
     }
@@ -762,7 +761,7 @@
       display: flex; justify-content: space-between;
       align-items: center; flex-wrap: wrap; gap: 1rem;
     }
-    footer p { font-size: 0.78rem; color: rgba(196,168,130,0.35); }
+    footer p { font-size: 1rem; color: rgba(196,168,130,0.5); }
 
     /* ===== REVEAL ANIMATIONS ===== */
     .reveal {
@@ -779,9 +778,9 @@
     @media (max-width: 1024px) {
       .wood-grid { grid-template-columns: repeat(3, 1fr); }
       .guarantee-grid { grid-template-columns: repeat(2, 1fr); }
-      .bulk-grid { grid-template-columns: repeat(3, 1fr); }
     }
     @media (max-width: 860px) {
+      body { font-size: 17px; }
       section { padding: 5rem 1.8rem; }
       nav { padding: 1rem 1.8rem; }
       nav.scrolled { padding: 0.8rem 1.8rem; }
@@ -804,13 +803,12 @@
       .trust-grid { grid-template-columns: 1fr 1fr; }
       .trust-item { border-right: none; border-bottom: 1px solid rgba(196,168,130,0.06); }
       .wood-grid { grid-template-columns: repeat(2, 1fr); }
-      .wood-card { height: 400px; }
+      .wood-card { height: 420px; }
       .guarantee-grid { grid-template-columns: 1fr; }
       .bulk-grid { grid-template-columns: 1fr; }
       .hero-stats { flex-wrap: wrap; gap: 2rem; }
       footer { padding: 3rem 1.8rem; }
       .footer-top, .footer-bottom { flex-direction: column; text-align: center; }
-      .trust-strip { padding: 0; }
     }
     @media (max-width: 500px) {
       .trust-grid { grid-template-columns: 1fr; }
@@ -918,9 +916,8 @@
 <!-- SPLIT: ABOUT -->
 <div class="split">
   <div class="split-photo reveal">
-    <img src="https://images.unsplash.com/photo-1562073085-856cc0a1a4a9?w=1000&q=80"
-         alt="Stacked seasoned firewood" loading="lazy"
-         onerror="this.src='https://images.pexels.com/photos/6270597/pexels-photo-6270597.jpeg?auto=compress&cs=tinysrgb&w=900'" />
+    <img src="https://images.pexels.com/photos/6270597/pexels-photo-6270597.jpeg?auto=compress&cs=tinysrgb&w=1000"
+         alt="Stacked seasoned firewood logs ready for delivery" loading="lazy" />
   </div>
   <div class="split-copy reveal reveal-delay-1">
     <div style="max-width:500px;">
@@ -980,9 +977,8 @@
   <div class="wood-grid">
     <!-- NAMIBIA WOOD -->
     <div class="wood-card reveal">
-      <img src="https://images.unsplash.com/photo-1604948501466-4e9c339b9c2f?w=800&q=80"
-           alt="Namibia hardwood logs — dense firewood"
-           onerror="this.src='https://images.pexels.com/photos/129733/pexels-photo-129733.jpeg?auto=compress&cs=tinysrgb&w=800'"
+      <img src="https://images.pexels.com/photos/129733/pexels-photo-129733.jpeg?auto=compress&cs=tinysrgb&w=800"
+           alt="Dense Namibian hardwood firewood logs — dry and seasoned"
            loading="lazy" />
       <div class="wood-overlay">
         <div class="wood-tags">
@@ -1002,9 +998,8 @@
 
     <!-- ROOIKRAANS -->
     <div class="wood-card reveal reveal-delay-1">
-      <img src="https://images.unsplash.com/photo-1585107216882-b2fce2af0083?w=800&q=80"
-           alt="Rooikraans firewood — Acacia cyclops braai wood"
-           onerror="this.src='https://images.pexels.com/photos/1632790/pexels-photo-1632790.jpeg?auto=compress&cs=tinysrgb&w=800'"
+      <img src="https://images.pexels.com/photos/1632790/pexels-photo-1632790.jpeg?auto=compress&cs=tinysrgb&w=800"
+           alt="Rooikraans Acacia cyclops firewood — popular braai wood"
            loading="lazy" />
       <div class="wood-overlay">
         <div class="wood-tags">
@@ -1024,9 +1019,8 @@
 
     <!-- KAMEELDORING -->
     <div class="wood-card reveal reveal-delay-2">
-      <img src="https://images.unsplash.com/photo-1542681260572-6f50d7796e7e?w=800&q=80"
-           alt="Kameeldoring — Camel thorn premium braai wood"
-           onerror="this.src='https://images.pexels.com/photos/338936/pexels-photo-338936.jpeg?auto=compress&cs=tinysrgb&w=800'"
+      <img src="https://images.pexels.com/photos/338936/pexels-photo-338936.jpeg?auto=compress&cs=tinysrgb&w=800"
+           alt="Kameeldoring camel thorn premium braai logs"
            loading="lazy" />
       <div class="wood-overlay">
         <div class="wood-tags">
@@ -1046,9 +1040,8 @@
 
     <!-- BLACK WATTLE -->
     <div class="wood-card reveal reveal-delay-3">
-      <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=800&q=80"
-           alt="Black wattle firewood — Acacia mearnsii"
-           onerror="this.src='https://images.pexels.com/photos/45842/pexels-photo-45842.jpeg?auto=compress&cs=tinysrgb&w=800'"
+      <img src="https://images.pexels.com/photos/45842/pexels-photo-45842.jpeg?auto=compress&cs=tinysrgb&w=800"
+           alt="Black wattle firewood logs from cleared invasive trees"
            loading="lazy" />
       <div class="wood-overlay">
         <div class="wood-tags">
@@ -1068,9 +1061,8 @@
 
     <!-- BLUE GUM -->
     <div class="wood-card reveal">
-      <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80"
-           alt="Blue gum eucalyptus firewood"
-           onerror="this.src='https://images.pexels.com/photos/1125848/pexels-photo-1125848.jpeg?auto=compress&cs=tinysrgb&w=800'"
+      <img src="https://images.pexels.com/photos/1125848/pexels-photo-1125848.jpeg?auto=compress&cs=tinysrgb&w=800"
+           alt="Blue gum eucalyptus firewood logs — affordable everyday wood"
            loading="lazy" />
       <div class="wood-overlay">
         <div class="wood-tags">
@@ -1129,9 +1121,8 @@
 
 <!-- PHOTO QUOTE BREAK -->
 <div class="photo-break">
-  <img src="https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?w=1800&q=80"
-       alt="Warm campfire at night"
-       onerror="this.src='https://images.pexels.com/photos/813872/pexels-photo-813872.jpeg?auto=compress&cs=tinysrgb&w=1600'"
+  <img src="https://images.pexels.com/photos/813872/pexels-photo-813872.jpeg?auto=compress&cs=tinysrgb&w=1600"
+       alt="Warm fire burning at night in a fire pit"
        loading="lazy" />
   <div class="photo-break-overlay">
     <p class="big-quote reveal">"The best fire starts with the <span>right wood</span>, delivered right to your door."</p>
@@ -1143,9 +1134,8 @@
   <div class="container">
     <div class="pricing-intro">
       <div class="pricing-photo reveal">
-        <img src="https://images.unsplash.com/photo-1604948501466-4e9c339b9c2f?w=900&q=80"
-             alt="Premium seasoned firewood" loading="lazy"
-             onerror="this.src='https://images.pexels.com/photos/129733/pexels-photo-129733.jpeg?auto=compress&cs=tinysrgb&w=800'" />
+        <img src="https://images.pexels.com/photos/1003555/pexels-photo-1003555.jpeg?auto=compress&cs=tinysrgb&w=900"
+             alt="Stacks of premium seasoned firewood ready for delivery" loading="lazy" />
       </div>
       <div class="reveal reveal-delay-1">
         <span class="label">Pricing</span>
@@ -1216,7 +1206,7 @@
           </tbody>
         </table>
       </div>
-      <p style="margin-top:1rem; font-size:0.8rem; color:var(--smoke); font-style:italic;">POA = Price on Application. WhatsApp us for current prices — we'll get back to you fast. Delivery R10/bag on all orders.</p>
+      <p style="margin-top:1.2rem; font-size:1rem; color:var(--smoke); font-style:italic;">POA = Price on Application. WhatsApp us for current prices — we'll get back to you fast. Delivery R10/bag on all orders.</p>
     </div>
   </div>
 </section>
@@ -1234,7 +1224,7 @@
       <div class="bulk-card reveal">
         <h3>Bag Order</h3>
         <div class="bulk-size">1 – 10 Bags</div>
-        <div class="bulk-price"><sup>R</sup>10 <span style="font-size:1rem;color:var(--smoke);">/ bag delivery</span></div>
+        <div class="bulk-price"><sup>R</sup>10 <span style="font-size:1.2rem;color:var(--smoke);">/ bag delivery</span></div>
         <p class="bulk-desc">Perfect for a weekend braai or a few evenings by the fireplace. Order any mix of wood types.</p>
         <a href="https://wa.me/27XXXXXXXXX" class="btn btn-wa" target="_blank" style="width:100%;justify-content:center;">Order Now</a>
       </div>
@@ -1298,7 +1288,7 @@
         💬 Open WhatsApp Chat
       </a>
       <a href="#wood" class="btn btn-outline" style="width:100%;justify-content:center;">Browse Wood Types</a>
-      <p style="margin-top:1.5rem;font-size:0.75rem;color:rgba(196,168,130,0.3);">Available Mon–Sat · Fast response times</p>
+      <p style="margin-top:1.5rem;font-size:1rem;color:rgba(196,168,130,0.4);">Available Mon–Sat · Fast response times</p>
     </div>
   </div>
 </section>
